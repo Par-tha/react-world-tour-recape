@@ -1,0 +1,12 @@
+.country-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.visited{
+    background-color: rgb(0, 79, 124);
+}
+.flag-container img {
+    width: 100px;
+}
